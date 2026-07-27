@@ -191,8 +191,7 @@ export const CheckoutModal: React.FC<CheckoutModalProps> = ({
       onClose();
 
       if (sendToWhatsApp) {
-        const waText = generateWhatsAppMessage(orderCode);
-        window.open(`https://wa.me/5491100000000?text=${waText}`, '_blank');
+        window.open('https://w.app/xuqw40', '_blank');
       }
     }, 600);
   };

@@ -19,8 +19,7 @@ export const Header: React.FC<HeaderProps> = ({
   const cartSubtotal = cartItems.reduce((acc, item) => acc + item.totalPrice, 0);
 
   const handleWhatsAppDirect = () => {
-    const text = encodeURIComponent('Hola GC3D! Quisiera hacer una consulta sobre impresiones 3D personalizadas.');
-    window.open(`https://wa.me/5491100000000?text=${text}`, '_blank');
+    window.open('https://w.app/xuqw40', '_blank');
   };
 
   return (

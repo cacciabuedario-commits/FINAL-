@@ -116,10 +116,7 @@ export const OrderTracker: React.FC<OrderTrackerProps> = ({ orders }) => {
                   <div className="flex items-center gap-3">
                     <button
                       onClick={() => {
-                        const waText = encodeURIComponent(
-                          `Hola GC3D! Quisiera consultar el estado de mi pedido con código *${order.trackingCode}*.`
-                        );
-                        window.open(`https://wa.me/5491100000000?text=${waText}`, '_blank');
+                        window.open('https://w.app/xuqw40', '_blank');
                       }}
                       className="px-3.5 py-2 bg-emerald-500/10 hover:bg-emerald-500/20 text-emerald-400 border border-emerald-500/30 rounded-xl text-xs font-bold transition-all flex items-center gap-1.5"
                     >

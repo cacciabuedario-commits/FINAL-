@@ -14,6 +14,7 @@ import { CheckoutModal } from './components/CheckoutModal';
 import { OrderTracker } from './components/OrderTracker';
 import { MaterialsGuide } from './components/MaterialsGuide';
 import { Footer } from './components/Footer';
+import { WhatsAppWidget } from './components/WhatsAppWidget';
 
 import { CartItem, CategoryId, ColorOption, CustomPrintQuote, MaterialType, Order, Product } from './types';
 import { GC3D_PRODUCTS } from './data/products';
@@ -402,6 +403,9 @@ export default function App() {
           onClose={() => setThreeModalProduct(null)}
         />
       )}
+
+      {/* Floating Interactive WhatsApp Button */}
+      <WhatsAppWidget />
     </div>
   );
 }
