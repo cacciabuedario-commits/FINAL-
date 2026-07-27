@@ -1,0 +1,6 @@
+{
+  "name": "GC3D - Impresión 3D & Pedidos Directos",
+  "description": "Catálogo interactivo de productos impresos en 3D, cotizador de archivos STL, personalización de colores/materiales y gestión de pedidos directos para GC3D.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

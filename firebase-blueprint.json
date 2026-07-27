@@ -1,0 +1,33 @@
+{
+  "entities": {
+    "orders": {
+      "title": "Orders",
+      "description": "3D print orders submitted by users",
+      "properties": {
+        "userId": { "type": "string" },
+        "clientName": { "type": "string" },
+        "clientEmail": { "type": "string" },
+        "clientPhone": { "type": "string" },
+        "shippingAddress": { "type": "string" },
+        "items": { "type": "array" },
+        "totalAmount": { "type": "number" },
+        "status": { "type": "string" },
+        "createdAt": { "type": "string" }
+      }
+    },
+    "stl_quotes": {
+      "title": "STL Quotes",
+      "description": "Custom STL model quotes calculated by the studio",
+      "properties": {
+        "userId": { "type": "string" },
+        "fileName": { "type": "string" },
+        "volumeCm3": { "type": "number" },
+        "material": { "type": "string" },
+        "infillPct": { "type": "number" },
+        "estimatedTimeHours": { "type": "number" },
+        "estimatedCost": { "type": "number" },
+        "createdAt": { "type": "string" }
+      }
+    }
+  }
+}
